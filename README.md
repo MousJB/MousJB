@@ -2,12 +2,13 @@
 
 I build applied AI and optimisation projects: LLM systems and their evaluation, operations research, forecasting and computer vision. Each project states what was measured, on which data, and where it falls short.
 
-🚀 **Start here:** [agent-eval-harness](https://github.com/MousJB/agent-eval-harness) · [job-shop-scheduler](https://github.com/MousJB/job-shop-scheduler) · [medvision-qa](https://github.com/MousJB/medvision-qa) · [bf-solar-price-battery-demo](https://github.com/MousJB/bf-solar-price-battery-demo)
+🚀 **Start here:** [jp-rag-eval-bench](https://github.com/MousJB/jp-rag-eval-bench) · [agent-eval-harness](https://github.com/MousJB/agent-eval-harness) · [job-shop-scheduler](https://github.com/MousJB/job-shop-scheduler) · [medvision-qa](https://github.com/MousJB/medvision-qa) · [bf-solar-price-battery-demo](https://github.com/MousJB/bf-solar-price-battery-demo)
 
 ## 🤖 LLM systems and evaluation
 
 | Project | What it shows | Result | Demo |
 |---|---|---|---|
+| 📚 [jp-rag-eval-bench](https://github.com/MousJB/jp-rag-eval-bench) | RAG on Japanese PDFs with citations, 2 retrievers × 2 small models, judge, CI regression | Hybrid + rerank: right passage ranked first 80% → 96% (56 AI-drafted questions) | [report](https://jp-rag-eval-bench.vercel.app) |
 | 🧪 [agent-eval-harness](https://github.com/MousJB/agent-eval-harness) | Japanese support agent with an evaluation harness and CI regression gate | Small model: 80% → 97.5% from prompt v1 to v2 (40 cases) | [report](https://agent-eval-harness-report.vercel.app) |
 | 🗾 [jp-telco-intent-finetune](https://github.com/MousJB/jp-telco-intent-finetune) | TF-IDF vs fine-tuned BERT vs few-shot LLMs in Japanese | BERT 96% vs best LLM 97% (100 synthetic messages), about 100× faster | [demo](https://jp-telco-intent-demo.vercel.app) |
 | 🛡️ [llm-gateway-jp](https://github.com/MousJB/llm-gateway-jp) | Gateway with fallback, PII masking, quotas and audit | 100% success during a simulated primary-model outage (n=50) | [dashboard](https://llm-gateway-jp.vercel.app/dashboard) |
